@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- E2.html
+     Validation with JavaScript. You don't need to change this file: write your code in E2.js.
+     Open this page in Chrome to test it, with the console open (F12; Cmd+Option+J on a Mac). -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Validation with JavaScript</title>
+  <link rel="stylesheet" href="E2.css">
+  <script src="E2.js" defer></script>
+</head>
+<body>
+  <!-- The page your script works with -->
+  <form id="register" novalidate>
+    <label for="name">Full name</label>
+    <input id="name" autocomplete="name" aria-describedby="name-error">
+    <p class="error" id="name-error"></p>
+    <label for="sid">Student number</label>
+    <input id="sid" placeholder="C00123456" aria-describedby="sid-error">
+    <p class="error" id="sid-error"></p>
+    <label for="email">College email</label>
+    <input id="email" type="email" autocomplete="email" aria-describedby="email-error">
+    <p class="error" id="email-error"></p>
+    <label for="year">Year</label>
+    <select id="year" aria-describedby="year-error">
+      <option value="">Choose…</option>
+      <option>1</option><option>2</option><option>3</option><option>4</option>
+    </select>
+    <p class="error" id="year-error"></p>
+    <button>Register</button>
+  </form>
+  <p id="status" role="status"></p>
+</body>
+</html>

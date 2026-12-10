@@ -1,0 +1,8 @@
+/* E1.css: styles for the sign-up form. You don't need to change this file. */
+form { display: grid; gap: 4px; max-width: 320px; }
+input, textarea, button { font: inherit; padding: 6px 10px; }
+.pw { display: flex; gap: 6px; } .pw input { flex: 1; }
+#left { margin: 0 0 6px; font-size: 14px; color: #475569; }
+#left.warn { color: #b91c1c; font-weight: bold; }
+.tick { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
+#join:disabled { opacity: .5; }

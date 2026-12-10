@@ -1,0 +1,6 @@
+/* E2.css: styles for the registration form. You don't need to change this file. */
+form { display: grid; gap: 2px; max-width: 320px; }
+input, select, button { font: inherit; padding: 6px 10px; }
+.error { min-height: 1.2em; margin: 0 0 4px; font-size: 14px; color: #b91c1c; }
+.invalid { border: 2px solid #b91c1c; background: #fef2f2; }
+#status { font-weight: bold; color: #15803d; }

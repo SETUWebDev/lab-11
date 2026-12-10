@@ -1,0 +1,12 @@
+/* E3.css: styles for the feedback wall. You don't need to change this file. */
+form { display: grid; gap: 4px; max-width: 340px; }
+#rating-label { margin: 0; font-weight: bold; }
+.star { font-size: 26px; line-height: 1; padding: 2px 4px; border: 0; background: none; color: #cbd5e1; cursor: pointer; }
+.star.on { color: #f59e0b; }
+textarea, #post { font: inherit; padding: 6px 10px; }
+#msg { margin: 0; color: #b91c1c; }
+h2 { font-size: 18px; margin: 14px 0 6px; }
+#wall { list-style: none; padding: 0; margin: 0; max-width: 340px; }
+#wall li { padding: 8px 12px; margin: 0 0 6px; border-radius: 10px; background: #f1f5f9; }
+#wall p { margin: 2px 0 4px; }
+.stars { color: #f59e0b; }

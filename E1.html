@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- E1.html
+     Interactive sign-up form. You don't need to change this file: write your code in E1.js.
+     Open this page in Chrome to test it, with the console open (F12; Cmd+Option+J on a Mac). -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive sign-up form</title>
+  <link rel="stylesheet" href="E1.css">
+  <script src="E1.js" defer></script>
+</head>
+<body>
+  <!-- The page your script works with -->
+  <form id="signup">
+    <label for="user">Username</label>
+    <input id="user" autocomplete="username">
+    <label for="pw">Password</label>
+    <div class="pw">
+      <input id="pw" type="password" autocomplete="new-password">
+      <button type="button" id="toggle" aria-pressed="false">Show</button>
+    </div>
+    <label for="bio">Short bio</label>
+    <textarea id="bio" maxlength="120" aria-describedby="left"></textarea>
+    <p id="left">120 characters left</p>
+    <label class="tick"><input type="checkbox" id="terms"> I agree to the society rules</label>
+    <button id="join" disabled>Join</button>
+  </form>
+</body>
+</html>

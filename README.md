@@ -10,7 +10,7 @@ The full brief, with live previews and automatic checks for every exercise, is i
 >
 > **Comments (header and body) should be included in all files.**
 >
-> **Complete an AI Disclosure document for this lab sheet and commit it to this repository, with your lab tasks.**
+> **Declare any AI use: an AI: line in every commit message, and AI-DISCLOSURE.md filled in (see Using AI).**
 
 ## Your progress
 
@@ -20,7 +20,7 @@ Tick each one off as you commit it (edit this README on github.com, or in VS Cod
 - [ ] Exercise 2: Validation with JavaScript (`E2.html`, `E2.css`, `E2.js`)
 - [ ] Exercise 3: A feedback wall (`E3.html`, `E3.css`, `E3.js`)
 - [ ] Extension 4: Your own contact form (the `E4` folder)
-- [ ] AI Disclosure document completed and committed
+- [ ] `AI-DISCLOSURE.md` filled in, and an `AI:` line in every commit message
 
 ## Exercise 1: Interactive sign-up form
 
@@ -81,10 +81,26 @@ There's no saving to a share drive. **Your work is handed in when you push it to
    - **GitHub Desktop:** *File* → *Clone repository*.
    - **Command line:** `git clone <this repository's address>`
 3. Work in the cloned folder: edit the starter files that are already here (`E1.html`, `E1.css` …). Open each exercise's page (E1.html) in **Chrome** and press F12 to see the console. The same exercises are on the course site, with live previews and automatic checks: copy your finished code back into these files.
-4. **Commit** each time you finish an exercise, with a short message saying what you did, e.g. "Finish exercise 2". Little and often is best: your commit history shows how you built your work.
+4. **Commit** each time you finish an exercise, with a short message saying what you did, e.g. "Finish exercise 2", and a last line saying whether you used AI (see *Using AI* below). Little and often is best: your commit history shows how you built your work.
 5. **Push** your commits to GitHub. Check on github.com that your latest work is there.
 
 Commits pushed after the deadline aren't marked.
+
+## Using AI
+
+AI is allowed in this module, but you must declare it, **as you go** and **at the end**. Together they keep a history of how you worked.
+
+- **Every commit message ends with a line starting `AI:`** that says whether and how you used AI for that work:
+
+  ```
+  Finish exercise 2
+
+  AI: ChatGPT explained :nth-child; I wrote the selectors myself
+  ```
+
+  or simply `AI: none`. In **VS Code**, press Enter for a new line in the commit message box. In **GitHub Desktop**, put it in *Description*. On the **command line**: `git commit -m "Finish exercise 2" -m "AI: none"`.
+- **Pasting in code from AI?** Commit it unchanged first (`AI: pasted from Copilot`), then commit your own changes, so the difference between the two commits shows exactly what you changed.
+- **Before the deadline, fill in [`AI-DISCLOSURE.md`](AI-DISCLOSURE.md)**: whether you used AI, where, your prompts or share links, the code you got, how you changed it, and what you learned. Commit it with your work.
 
 ## Feedback
 
